@@ -1323,13 +1323,11 @@
                         <select id="service" name="service" required 
                                 class="peer w-full px-4 py-4 bg-charcoal-600 border-2 border-charcoal-500 rounded-xl text-white focus:border-pink-400 focus:outline-none transition-all duration-300">
                             <option value="">Select Service</option>
-                            <option value="haircut-styling">Haircut & Styling - R350</option>
-                            <option value="hair-coloring">Hair Coloring - R650</option>
-                            <option value="facial-treatment">Facial Treatment - R450</option>
-                            <option value="manicure-pedicure">Manicure & Pedicure - R280</option>
-                            <option value="eyebrow-threading">Eyebrow Threading - R120</option>
-                            <option value="makeup-application">Makeup Application - R400</option>
-                            <option value="full-package">Full Glam Package - R1200</option>
+                            <option value="soft-glam">Soft Glam - R600</option>
+                            <option value="full-glam">Full Glam - R750</option>
+                            <option value="bridal">Bridal - R850</option>
+                            <option value="matric-dance">Matric Dance - R750</option>
+                            <option value="house">House (Price Depends On Distance)</option>
                         </select>
                         <label for="service" class="absolute left-2 -top-2 text-pink-400 text-sm bg-charcoal-700 px-2">
                             Service Required
@@ -1395,7 +1393,7 @@
                             </div>
                             <div>
                                 <h3 class="text-white font-semibold text-lg mb-2">Our Location</h3>
-                                <p class="text-gray-300">123 Beauty Avenue<br/>Sandton, Johannesburg<br/>South Africa, 2196</p>
+                                <p class="text-gray-300">WorkPods<br/>President Park AH<br/>Midrand, South Africa</p>
                             </div>
                         </div>
                     </div>
@@ -1429,9 +1427,7 @@
                             <div>
                                 <h3 class="text-white font-semibold text-lg mb-2">Opening Hours</h3>
                                 <p class="text-gray-300">
-                                    Mon - Fri: 9:00 AM - 6:00 PM<br/>
-                                    Saturday: 9:00 AM - 5:00 PM<br/>
-                                    Sunday: Closed
+                                    Everyday: 9:00 AM - 5:00 PM
                                 </p>
                             </div>
                         </div>
@@ -1452,7 +1448,7 @@
                 <div class="relative h-[600px] rounded-3xl overflow-hidden shadow-2xl border-4 border-charcoal-800 group">
                     <div class="absolute inset-0 bg-gradient-to-br from-pink-500/10 to-rose-500/10 pointer-events-none z-10 group-hover:opacity-0 transition-opacity duration-500"></div>
                     <iframe 
-                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d28732.01234567890!2d28.0473!3d-26.1076!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1e950c68f0406a51%3A0x238ac9d9b1d34041!2sSandton%2C%20Johannesburg%2C%20South%20Africa!5e0!3m2!1sen!2s!4v1234567890123!5m2!1sen!2s"
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3585.9204179929525!2d28.142328!3d-26.003424199999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1e956ddfa81371ad%3A0x24384a804cf06acb!2sWorkPods!5e0!3m2!1sen!2sza!4v1767682153499!5m2!1sen!2sza"
                         width="100%" 
                         height="100%" 
                         style="border:0;" 
@@ -1469,13 +1465,13 @@
     <!-- Floating Action Bar -->
     <div class="fixed bottom-8 right-8 z-50 flex flex-col space-y-4">
         <!-- Shopping Cart Button -->
-        <button onclick="toggleCart()" 
+        <!-- <button onclick="toggleCart()" 
                 class="group relative bg-pink-500 hover:bg-pink-400 text-white p-4 rounded-full shadow-2xl transform hover:scale-110 transition-all duration-300 hover:shadow-pink-500/25 hover:shadow-2xl">
             <svg class="w-6 h-6 group-hover:rotate-12 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"></path>
             </svg>
             <span id="cart-count" class="hidden absolute -top-2 -right-2 bg-red-500 text-white text-xs w-6 h-6 rounded-full flex items-center justify-center font-bold">0</span>
-        </button>
+        </button> -->
 
         <!-- WhatsApp Chat Button -->
         <a href="https://wa.me/27820987307?text=Hi%2C%20I%27d%20like%20to%20chat%20about%20your%20services" 
@@ -1688,7 +1684,7 @@
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
                             </svg>
-                            <span>123 Beauty Avenue, Sandton<br/>Johannesburg, South Africa</span>
+                            <span>WorkPods<br/>President Park AH, Midrand<br/>South Africa</span>
                         </li>
                         <li class="flex items-center text-gray-400">
                             <svg class="w-5 h-5 text-pink-400 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
